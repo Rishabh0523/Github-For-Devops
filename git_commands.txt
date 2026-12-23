@@ -6,3 +6,8 @@
   git status
   rm -r testing.py
   git restore testing.py
+  git remote add origin 
+  git remote -v
+  git push -u origin master
+  git remote set-url origin 
+
