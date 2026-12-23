@@ -10,5 +10,3 @@
   git remote -v
   git push -u origin master
   git remote set-url origin 
-
-this is
